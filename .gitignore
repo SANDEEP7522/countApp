@@ -73,3 +73,43 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+
+# Node modules
+node_modules/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Android build files
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+
+# iOS build files
+ios/build/
+ios/Pods/
+ios/DerivedData/
+
+# Environment files
+.env
+.env.*.local
+
+# Metro bundler cache
+.expo/
+.cache/
+.tmp/
+.bundle/
+
+# Jest coverage
+coverage/

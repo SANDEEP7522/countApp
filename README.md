@@ -95,3 +95,56 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+
+
+
+###   INSTALL_FAILED_INSUFFICIENT_STORAGE
+
+
+## Purane apps uninstall karo (ADB)
+
+Emulator running ho:
+
+adb shell pm list packages | grep yourapp
+
+
+Uninstall:
+
+
+adb uninstall com.aaaaaaaaa
+
+## FIX 4: Emulator storage check (optional)
+adb shell df -h
+
+
+Agar /data full hai → wipe data zaroori.
+
+## FIX 5: Build clean + reinstall
+cd android
+./gradlew clean
+cd ..
+npx react-native run-android
+
+## FIX 6: Real device use karo (Best)
+
+Agar emulator heavy lag raha hai:
+
+Phone me USB debugging ON
+
+Connect phone
+
+Run:
+
+* npx react-native run-android
+
+
+
+git clone https://github.com/username/my-react-native-app.git
+cd my-react-native-app
+npm install
+npx pod-install ios
+npx react-native run-android
+npx react-native run-ios
+
